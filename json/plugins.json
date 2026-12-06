@@ -887,6 +887,12 @@
     "v": "2021.06.22"
   },
   {
+    "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Word_BG_Highlight.zip",
+    "desc": "Highlights occurrences of text entered in the Findbar with a solid color",
+    "module": "cuda_word_bghighlight",
+    "v": "2026.12.06"
+  },
+  {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/treehelpers/treehelper.HTML_XML.zip",
     "desc": "TreeHelper for HTML/XML",
     "module": "cuda_tree_xml",
