@@ -492,7 +492,13 @@
     "v": "2026.11.27"
   },
   {
-    "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Live_Word_Count.zip",
+    "url": "https://github.com/OrangeSauce99/cuda_wordbghighlight/releases/download/v0.2/Cudatextplugin-v0.2.zip",
+    "desc": "Highlights text that is typed in the find searchbar at the bottom",
+    "module": "cuda_word_bghighlight",
+    "v": "2026.12.06"
+  },
+  {
+    "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Word_.zip",
     "desc": "Shows word/character count in the editor corner",
     "module": "cuda_live_word_count",
     "v": "2026.10.30"
