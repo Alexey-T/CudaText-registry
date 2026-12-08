@@ -1,5 +1,11 @@
 [
   {
+    "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Ace_Jump.zip",
+    "desc": "Instantly moves caret to any visible point in the code using keyboard only",
+    "module": "cuda_ace_jump",
+    "v": "2026.12.08"
+  },
+  {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.AI_Local.zip",
     "desc": "Connects to Ollama to use a Large Language Model (LLM) locally",
     "module": "cuda_ailocal",
