@@ -336,12 +336,6 @@
     "v": "2026.11.21"
   },
   {
-    "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Filter_Lines.zip",
-    "desc": "Makes new ui-tab: filtering of current document by substring/RegEx",
-    "module": "cuda_filter_lines",
-    "v": "2026.12.10"
-  },
-  {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Focus_Mode.zip",
     "desc": "Shades all lines except current paragraph",
     "module": "cuda_focus_mode",
