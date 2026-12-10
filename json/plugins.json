@@ -607,9 +607,15 @@
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Paste_as_String.zip",
-    "desc": "Pastes from clipboard as 'string' for cur lexer",
+    "desc": "Pastes from clipboard as 'string' for current lexer",
     "module": "cuda_paste_as_string",
     "v": "2016.10.06"
+  },
+  {
+    "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.PHP_Go_to_Definition.zip",
+    "desc": "Go to definition for PHP: functions, methods, properties, constants, classes",
+    "module": "cuda_php_goto_def",
+    "v": "2026.12.10"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Plain_Tasks.zip",
