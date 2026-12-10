@@ -615,7 +615,7 @@
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.PHP_Go_to_Definition.zip",
     "desc": "Go to definition for PHP: functions, methods, properties, constants, classes",
     "module": "cuda_php_goto_def",
-    "v": "2026.12.10"
+    "v": "2026.12.10.1"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Plain_Tasks.zip",
