@@ -344,7 +344,7 @@
   {
     "module": "cuda_lint_markdownlint",
     "url": "https://sourceforge.net/projects/cudatext/files/addons/linters/linter.Markdown_using_rumdl.zip",
-    "v": "2026.12.15",
+    "v": "2026.12.16",
     "desc": "Linter for Markdown, using 'rumdl'"
   },
   {
