@@ -291,7 +291,7 @@
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Exit_on_Last_Tab.zip",
     "desc": "Exits CudaText when the last tab is closed",
     "module": "cuda_exit_on_last_tab",
-    "v": "2026.12.14"
+    "v": "2026.12.15"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Explorer_Integration.zip",
