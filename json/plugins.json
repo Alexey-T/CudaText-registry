@@ -27,7 +27,7 @@
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Auto_Save.zip",
     "desc": "Auto-saves modified files: by timer / on closing file / etc",
     "module": "cuda_auto_save",
-    "v": "2026.11.21"
+    "v": "2026.12.27"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.AutoIt_Helper.zip",
@@ -309,7 +309,7 @@
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.ExTerminal.zip",
     "desc": "Emulates OS Terminal, mimics terminal w/o separate input field",
     "module": "cuda_exterminal",
-    "v": "2026.11.21"
+    "v": "2026.12.27"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Extract_Strings.zip",
@@ -465,7 +465,7 @@
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.HTML_Tidy.zip",
     "desc": "Validates HTML documents using Tidy tool",
     "module": "cuda_html_tidy",
-    "v": "2026.11.21"
+    "v": "2026.12.27"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.HTML-CSS-Markdown_Tooltips.zip",
@@ -519,7 +519,7 @@
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.LSP_Client.zip",
     "desc": "Supports LSP protocol for IntelliSense",
     "module": "cuda_lsp",
-    "v": "2026.11.21.1"
+    "v": "2026.12.27"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Markdown_Advanced_Preview.zip",
@@ -579,7 +579,7 @@
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Numbered_Bookmarks.zip",
     "desc": "Allows to set/goto numbered bookmarks (1..8)",
     "module": "cuda_num_bookmarks",
-    "v": "2025.11.19"
+    "v": "2026.12.27"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Number_Utils.zip",
@@ -603,7 +603,7 @@
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Pandoc_Helper.zip",
     "desc": "Uses Pandoc tool to convert file to many formats",
     "module": "cuda_pandoc",
-    "v": "2026.11.21"
+    "v": "2026.12.27"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Password_Generator.zip",
@@ -757,7 +757,7 @@
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Snippets.zip",
     "desc": "Snippets engine; it's described in the CudaText Wiki",
     "module": "cuda_snippets",
-    "v": "2026.11.21"
+    "v": "2026.12.27"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Spell_Checker.zip",
