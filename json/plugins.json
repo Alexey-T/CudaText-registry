@@ -312,6 +312,12 @@
     "v": "2026.12.27"
   },
   {
+    "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.ExTerminalPlus.zip",
+    "desc": "Emulates OS Terminal, mimics terminal w/o separate input field",
+    "module": "cuda_exterminal_plus",
+    "v": "2026.12.28"
+  },
+  {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Extract_Strings.zip",
     "desc": "Dialog to enter reg.ex., and find list of strings",
     "module": "cuda_extract_strings",
@@ -472,6 +478,12 @@
     "desc": "Shows tooltips for HTML/CSS/Markdown: colors, picture filenames, etc",
     "module": "cuda_html_tooltips",
     "v": "2026.11.21"
+  },
+  {
+    "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.i18n_Toolchain.zip",
+    "desc": "Extract, merge and compile gettext catalogues (.pot, .po, .mo)",
+    "module": "cuda_i18n_toolchain",
+    "v": "2026.12.27"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Insert_Emoji.zip",
