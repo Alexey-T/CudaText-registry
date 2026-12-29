@@ -315,7 +315,7 @@
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.ExTerminalPlus.zip",
     "desc": "Emulates OS Terminal, mimics terminal w/o separate input field",
     "module": "cuda_exterminal_plus",
-    "v": "2026.12.28"
+    "v": "2026.12.29"
   },
   {
     "url": "https://sourceforge.net/projects/cudatext/files/addons/plugins/plugin.Extract_Strings.zip",
